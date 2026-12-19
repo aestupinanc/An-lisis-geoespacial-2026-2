@@ -8,5 +8,7 @@ scikit-learn==1.10.0
 statsmodels==0.15.0
 libpysal==4.15.1
 esda==2.10.0
+spreg==1.9.2
+threadpoolctl==3.8.0
 ipykernel==7.4.0
 jupyterlab==4.7.0
