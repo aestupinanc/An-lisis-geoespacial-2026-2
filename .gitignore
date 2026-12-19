@@ -1,0 +1,14 @@
+# Copias locales de Drive
+/AGE/
+/AGE_local/
+/AGE-*.zip
+/AGE-*/
+
+# Archivos creados al ejecutar el cuaderno
+/resultados/
+.ipynb_checkpoints/
+__pycache__/
+/.venv/
+*.gpkg-shm
+*.gpkg-wal
+*.tif.aux.xml
